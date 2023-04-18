@@ -1,3 +1,2 @@
-Welcome to the tl1_tp3_2023-JoacoC5 wiki!
 Una wiki se refiere a una colección de documentos que pueden ser creados y/o modificados por los usuarios de la misma.
 En github, cada repositorio tiene su propia wiki para alojar documentación, o crear documentos desde el propio github. El principal uso de los mismos es compartir información más larga y detalla sobre el proyecto, como sus principios básicos, el como fue diseñado, como utilizarlo, además de todo aquello que se crea necesario. En un repositorio publico, todos tienen acceso a la wiki, en cambio en un repositorio privado, solo aquellos con el acceso permitido podrán acceder a la wiki.
